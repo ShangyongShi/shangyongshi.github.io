@@ -43,7 +43,7 @@ Whether precipitation reaches the ground as rain or snow determines if water is 
 
 <figure class="fig-right" style="width:36%">
   <img src="/research/figures/web/sepetrend_map_confs.jpg" alt="Trends in the snow event to precipitation event ratio">
-  <figcaption>Trends in the snow-event-to-precipitation-event (SE/PE) ratio.
+  <figcaption>Trends in the snow-event-to-precipitation-event (SE/PE) ratio.</figcaption>
 </figure>
 
 
@@ -179,7 +179,7 @@ At climate scales, I use statistics, energetic theory, reduced-order models, and
 
 <figure class="fig-full">
   <img src="/research/figures/web/Shi_Zhang_graphical_abstract.jpg" alt="Energetic regimes of regional precipitation change">
-  <figcaption>Graphical Abstract
+  <figcaption>Graphical abstract</figcaption>
 </figure>
 
 
